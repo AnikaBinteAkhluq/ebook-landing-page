@@ -1,0 +1,363 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+header {
+    background-color: #1e3a5f;
+    color: white;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 16px;
+}
+
+header button {
+    background-color: #f59e0b;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+#home {
+    background-color: #f3f7fb;
+    padding: 60px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+#home h2 {
+    font-size: 40px;
+    color: #1e3a5f;
+    margin-bottom: 20px;
+}
+
+#home p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+#home img {
+    width: 300px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+#home button {
+    background-color: #f59e0b;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+#about {
+    padding: 60px 10%;
+    background-color: white;
+}
+
+#about h2 {
+    text-align: center;
+    font-size: 32px;
+    color: #1e3a5f;
+}
+
+#about h3 {
+    color: #1e3a5f;
+    font-size: 22px;
+}
+
+#about p {
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+#about ul {
+    padding-left: 25px;
+}
+
+#about li {
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+#features {
+    background-color: #f3f7fb;
+    padding: 60px 10%;
+}
+
+#features h2 {
+    text-align: center;
+    font-size: 32px;
+    color: #1e3a5f;
+    margin-bottom: 40px;
+}
+
+.features {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.feature-card {
+    background-color: white;
+    width: 30%;
+    padding: 25px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.feature-card h3 {
+    color: #1e3a5f;
+    font-size: 22px;
+}
+
+.feature-card p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+#pricing {
+    background-color: white;
+    padding: 60px 10%;
+    text-align: center;
+}
+
+#pricing h2 {
+    font-size: 32px;
+    color: #1e3a5f;
+    margin-bottom: 30px;
+}
+
+.pricing-card {
+    width: 300px;
+    margin: 0 auto;
+    padding: 30px;
+    border: 2px solid #1e3a5f;
+    border-radius: 10px;
+    background-color: #f3f7fb;
+}
+
+.pricing-card h3 {
+    color: #1e3a5f;
+    font-size: 24px;
+}
+
+.pricing-card p {
+    font-size: 18px;
+}
+
+.pricing-card strong {
+    color: #f59e0b;
+    font-size: 24px;
+}
+
+.pricing-card button {
+    background-color: #f59e0b;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+#contact {
+    background-color: #f3f7fb;
+    padding: 60px 10%;
+}
+
+#contact h2 {
+    text-align: center;
+    font-size: 32px;
+    color: #1e3a5f;
+    margin-bottom: 30px;
+}
+
+#contact form {
+    width: 400px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 30px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+
+#contact label {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+#contact input,
+#contact select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+#contact button {
+    width: 100%;
+    background-color: #f59e0b;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 5px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+footer {
+    background-color: #1e3a5f;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+footer a {
+    color: #f59e0b;
+    text-decoration: none;
+    margin: 0 5px;
+}
+
+button {
+    transition: 0.3s;
+}
+button:hover {
+    background-color: #d97706;
+    transform: scale(1.05);
+}
+
+
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    #home {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #home h2 {
+        font-size: 32px;
+    }
+
+    #home img {
+        width: 250px;
+        height: 300px;
+    }
+
+    .features {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .feature-card {
+        width: 80%;
+    }
+
+    #contact form {
+        width: 100%;
+        box-sizing: border-box;
+    }
+    .reviews {
+    flex-direction: column;
+    align-items: center;
+}
+
+.review-card {
+    width: 80%;
+}
+}
+
+#reviews {
+    background-color: white;
+    padding: 60px 10%;
+}
+
+#reviews h2 {
+    text-align: center;
+    font-size: 32px;
+    color: #1e3a5f;
+    margin-bottom: 40px;
+}
+
+.reviews {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.review-card {
+    width: 30%;
+    padding: 25px;
+    background-color: #f3f7fb;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.review-card h3 {
+    color: #1e3a5f;
+}
+
+.review-card p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+#faq {
+    background-color: #f3f7fb;
+    padding: 60px 10%;
+}
+
+#faq h2 {
+    text-align: center;
+    font-size: 32px;
+    color: #1e3a5f;
+    margin-bottom: 30px;
+}
+
+#faq details {
+    background-color: white;
+    margin-bottom: 15px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+#faq summary {
+    font-size: 18px;
+    font-weight: bold;
+    color: #1e3a5f;
+    cursor: pointer;
+}
+
+#faq details p {
+    font-size: 16px;
+    line-height: 1.5;
+}
